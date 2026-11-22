@@ -3123,7 +3123,7 @@ const data = {
             language: "ingliz-tili",
             title: "Fixies",
             type: "mult",
-            img: "https://arab-data.pages.dev/inglis%20tili/img/hqdefault.webp",
+            img: "https://arab-data.pages.dev/inglis%20tili/img/fixies.jpg",
             meta: "daraja: A2-B2",
             episodes: [
                 {
