@@ -1,0 +1,380 @@
+1
+00:00:00,840 --> 00:00:02,399
+The Short Circuit
+
+2
+00:00:04,120 --> 00:00:07,280
+Are you sure we're allowed to play in your dad's office?
+
+3
+00:00:07,560 --> 00:00:09,240
+We're not gonna play in here.
+
+4
+00:00:09,359 --> 00:00:10,880
+We came here on a tour.
+
+5
+00:00:10,960 --> 00:00:13,560
+I think this place is like a real museum.
+
+6
+00:00:15,759 --> 00:00:17,280
+Just take a look at that!
+
+7
+00:00:17,800 --> 00:00:19,719
+I have no idea what it is.
+
+8
+00:00:19,879 --> 00:00:22,519
+And this thing is a complete mystery!
+
+9
+00:00:23,199 --> 00:00:25,240
+Keep it down, this is a museum, you know?
+
+10
+00:00:25,560 --> 00:00:27,480
+What a great museum guide you are!
+
+11
+00:00:27,560 --> 00:00:29,000
+You know absolutely nothing!
+
+12
+00:00:29,000 --> 00:00:30,160
+How can you say you don't know?
+
+13
+00:00:30,239 --> 00:00:31,120
+I know!
+
+14
+00:00:34,200 --> 00:00:36,679
+I'd like to run a test here, on the capacitor.
+
+15
+00:00:36,759 --> 00:00:37,359
+On this one?
+
+16
+00:00:37,439 --> 00:00:38,240
+Don't touch!
+
+17
+00:00:38,359 --> 00:00:39,240
+Why can't I?
+
+18
+00:00:39,359 --> 00:00:40,600
+It's not a museum!
+
+19
+00:00:40,600 --> 00:00:41,480
+Because it's dangerous!
+
+20
+00:00:41,480 --> 00:00:43,399
+If you touch it, the shock could be deadly!
+
+21
+00:00:43,399 --> 00:00:46,799
+But you two are touching it all the time! I've seen it!
+
+22
+00:00:46,840 --> 00:00:49,879
+The only time is when the device is turned off.
+
+23
+00:00:49,920 --> 00:00:51,799
+And right now the device is running.
+
+24
+00:00:54,679 --> 00:00:58,920
+For many centuries the Fixies only had to work on mechanical devices.
+
+25
+00:00:59,000 --> 00:01:01,320
+But after the discovery of electricity,
+
+26
+00:01:01,439 --> 00:01:04,560
+the Fixies had to master electrical devices as well.
+
+27
+00:01:05,680 --> 00:01:08,960
+At first, Fixies were getting terrible shocks,
+
+28
+00:01:09,079 --> 00:01:11,519
+and they really, really hurt!
+
+29
+00:01:11,760 --> 00:01:16,879
+Over time, the Fixies figured out that you can't fix appliances when they're turned on,
+
+30
+00:01:17,120 --> 00:01:20,640
+and bare wires should never, ever be touched.
+
+31
+00:01:21,159 --> 00:01:25,640
+And Fixies also learned that electricity can travel not just through wires,
+
+32
+00:01:25,640 --> 00:01:27,400
+but through plain old water.
+
+33
+00:01:27,400 --> 00:01:32,200
+So that's why if a broken wire ever ends up in a puddle of water,
+
+34
+00:01:32,800 --> 00:01:37,600
+you must never get close to it or you could get a terrible shock!
+
+35
+00:01:37,800 --> 00:01:40,160
+Fixies learn all these important rules,
+
+36
+00:01:40,160 --> 00:01:43,760
+and they hope humans understand that they need to learn them as well.
+
+37
+00:01:46,160 --> 00:01:46,840
+Look!
+
+38
+00:01:47,600 --> 00:01:49,840
+Now here's one I know about.
+
+39
+00:01:50,160 --> 00:01:53,080
+It's an old radio my dad got for my grandpa.
+
+40
+00:01:53,160 --> 00:01:55,680
+More than 60 years old! Can you believe it?
+
+41
+00:01:57,400 --> 00:01:58,280
+Your grandpa?
+
+42
+00:01:59,280 --> 00:02:00,520
+The old radio!
+
+43
+00:02:00,960 --> 00:02:02,160
+That was a joke.
+
+44
+00:02:02,320 --> 00:02:03,600
+Is it still working?
+
+45
+00:02:04,240 --> 00:02:06,160
+I don't know. Let's check.
+
+46
+00:02:25,560 --> 00:02:26,439
+What was that?
+
+47
+00:02:26,919 --> 00:02:29,520
+It looks like the electricity got turned off.
+
+48
+00:02:29,520 --> 00:02:31,479
+Maybe it was a short circuit.
+
+49
+00:02:31,599 --> 00:02:32,840
+I'll go find out!
+
+50
+00:02:37,280 --> 00:02:40,599
+Oh! So it was you who caused the short circuit!
+
+51
+00:02:40,680 --> 00:02:42,879
+I was in here showing all these things to Nolik,
+
+52
+00:02:43,000 --> 00:02:45,280
+and we wanted to turn on the radio.
+
+53
+00:02:45,360 --> 00:02:46,840
+We flipped the switch on,
+
+54
+00:02:46,960 --> 00:02:49,599
+and then suddenly – kaboom! – the lights go off!
+
+55
+00:02:49,680 --> 00:02:52,479
+They're off everywhere in the apartment!
+
+56
+00:02:52,599 --> 00:02:55,639
+So then how can I even warm up my pizza now?
+
+57
+00:02:55,639 --> 00:02:59,599
+Soon it will warm up all by itself now that the refrigerator isn't working.
+
+58
+00:02:59,919 --> 00:03:04,399
+Simka, uh, what is that thing you said? A short circuit?
+
+59
+00:03:06,519 --> 00:03:10,759
+Electricity goes back and forth from an appliance with two separate wires.
+
+60
+00:03:10,959 --> 00:03:15,399
+For example, an iron uses the electricity it needs to get hot.
+
+61
+00:03:15,639 --> 00:03:19,639
+But if those two wires start touching each other without the iron in the middle,
+
+62
+00:03:19,799 --> 00:03:21,959
+then the wires will get hot instead.
+
+63
+00:03:22,119 --> 00:03:24,679
+And this can cause the wires to burn out.
+
+64
+00:03:25,159 --> 00:03:28,120
+When this happens, it's called a short circuit.
+
+65
+00:03:28,280 --> 00:03:31,879
+Short circuits can happen when the coating around a wire is worn out,
+
+66
+00:03:32,000 --> 00:03:34,719
+or when an appliance is broken on the inside of it.
+
+67
+00:03:36,360 --> 00:03:39,280
+So when you tried turning on that old broken radio,
+
+68
+00:03:39,400 --> 00:03:41,439
+the wires in the apartment started burning.
+
+69
+00:03:41,520 --> 00:03:43,680
+Does that mean all the wires got destroyed?
+
+70
+00:03:43,800 --> 00:03:44,640
+Don't worry!
+
+71
+00:03:44,879 --> 00:03:47,920
+In our apartment there's an automatic switch to stop that.
+
+72
+00:03:48,000 --> 00:03:51,400
+It turns off the electricity when the wires start getting too hot.
+
+73
+00:03:52,240 --> 00:03:53,120
+Oof!
+
+74
+00:03:53,560 --> 00:03:56,400
+And what about that, uh, uh, automatic switch?
+
+75
+00:03:56,400 --> 00:03:58,800
+Is that something you need your mom and dad to turn on?
+
+76
+00:03:58,800 --> 00:04:01,040
+No question! You definitely would!
+
+77
+00:04:01,120 --> 00:04:02,759
+But you have us!
+
+78
+00:04:03,080 --> 00:04:03,680
+Yeah!
+
+79
+00:04:03,759 --> 00:04:06,599
+And we have Papus and Masiya.
+
+80
+00:04:06,719 --> 00:04:08,240
+I'll go tell them what happened here.
+
+81
+00:04:08,240 --> 00:04:10,640
+And you guys, you turn off the radio.
+
+82
+00:04:11,120 --> 00:04:12,719
+But we'll get electrocuted.
+
+83
+00:04:13,080 --> 00:04:14,520
+What do you mean electrocuted?
+
+84
+00:04:14,599 --> 00:04:16,759
+Thanks to you, there's no electricity!
+
+85
+00:04:27,000 --> 00:04:28,400
+Are you ready?
+
+86
+00:04:31,399 --> 00:04:32,399
+Pull it up!
+
+87
+00:04:38,399 --> 00:04:39,399
+Hurrah!
+
+88
+00:04:40,399 --> 00:04:41,399
+Tideesh!
+
+89
+00:04:45,399 --> 00:04:49,439
+So, Tom Thomas, what are we doing next? Hmm.
+
+90
+00:04:50,359 --> 00:04:51,839
+Why don't we continue with our tour?
+
+91
+00:04:51,839 --> 00:04:53,639
+Hey, wait for me! I'm coming!
+
+92
+00:04:54,319 --> 00:04:55,000
+Hey, wait!
+
+93
+00:04:55,079 --> 00:04:58,039
+I thought you were fixing the television with Papus and Masiya.
+
+94
+00:04:58,079 --> 00:05:02,359
+They asked me to come here and stay with you on your awesome museum tour.
+
+95
+00:05:02,479 --> 00:05:05,679
+That way there'll be less for them to fix in here later.
+
