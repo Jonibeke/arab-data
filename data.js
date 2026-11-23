@@ -3131,6 +3131,7 @@ const data = {
                     title: "The Drain",
                     about: "",
                     img:      "",
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/fiksiz/mashq/001A.js",
                     video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/002%20-%20The%20Drain.mp4",
                     subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/002%20-%20The%20Drain.srt",
                     analyses: [

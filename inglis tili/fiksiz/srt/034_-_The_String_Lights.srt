@@ -1,0 +1,472 @@
+1
+00:00:00,000 --> 00:00:04,120
+The String Lights
+
+2
+00:00:04,120 --> 00:00:09,000
+We're almost all done.
+
+3
+00:00:09,339 --> 00:00:09,839
+Yeah!
+
+4
+00:00:10,759 --> 00:00:12,820
+Now Santa Claus is going to come over.
+
+5
+00:00:13,220 --> 00:00:13,880
+He'll say,
+
+6
+00:00:14,200 --> 00:00:15,540
+One, two, three.
+
+7
+00:00:15,980 --> 00:00:17,300
+Lights light up the tree.
+
+8
+00:00:17,660 --> 00:00:18,839
+Then we'll get our presents.
+
+9
+00:00:19,600 --> 00:00:21,320
+The real Santa Claus?
+
+10
+00:00:21,640 --> 00:00:23,039
+Yeah, for sure.
+
+11
+00:00:23,080 --> 00:00:25,199
+The real Santa Claus will come to you?
+
+12
+00:00:25,560 --> 00:00:26,600
+You'll see for yourself.
+
+13
+00:00:26,600 --> 00:00:28,879
+He comes to me every year.
+
+14
+00:00:30,679 --> 00:00:32,759
+OK, so let's practice!
+
+15
+00:00:33,359 --> 00:00:37,280
+One, two, three! Lights light up the tree!
+
+16
+00:00:39,800 --> 00:00:41,000
+Huh?
+
+17
+00:00:44,840 --> 00:00:46,439
+The string light's burned out!
+
+18
+00:00:47,320 --> 00:00:49,039
+And we don't have another one!
+
+19
+00:00:49,200 --> 00:00:50,560
+Tom Thomas!
+
+20
+00:00:50,719 --> 00:00:52,920
+Santa Claus is almost here!
+
+21
+00:00:53,120 --> 00:00:54,359
+Is the tree ready?
+
+22
+00:00:54,719 --> 00:00:55,480
+No!
+
+23
+00:00:56,120 --> 00:00:57,280
+Not quite yet!
+
+24
+00:00:57,439 --> 00:00:58,640
+Oh no! Oh no!
+
+25
+00:00:58,640 --> 00:01:00,240
+What are we going to do?
+
+26
+00:01:00,520 --> 00:01:01,719
+I'll be right back!
+
+27
+00:01:02,039 --> 00:01:03,399
+Tom Thomas, what do you think?
+
+28
+00:01:03,399 --> 00:01:07,040
+Will Santa Claus give you any presents if there aren't any lights on the tree?
+
+29
+00:01:07,120 --> 00:01:09,599
+No way! It's not right without the light.
+
+30
+00:01:09,719 --> 00:01:11,439
+It just wouldn't be magical.
+
+31
+00:01:11,799 --> 00:01:12,719
+Papus!
+
+32
+00:01:12,960 --> 00:01:14,040
+Masiya!
+
+33
+00:01:14,599 --> 00:01:17,359
+Santa Claus is about to come to Tom Thomas,
+
+34
+00:01:17,480 --> 00:01:20,439
+but the string lights on the tree, they all burned out!
+
+35
+00:01:21,000 --> 00:01:22,799
+They all burned out? Really?
+
+36
+00:01:22,799 --> 00:01:28,640
+The bulbs in a string light are connected together like a chain
+
+37
+00:01:28,640 --> 00:01:30,959
+with a piece of wire between each bulb.
+
+38
+00:01:31,319 --> 00:01:34,759
+When you turn on a string light, electricity flows through the wire
+
+39
+00:01:34,759 --> 00:01:37,239
+lighting up each of the bulbs along its way.
+
+40
+00:01:37,599 --> 00:01:41,039
+But if any of the bulbs gets burned out, the circuit will be broken
+
+41
+00:01:41,039 --> 00:01:43,340
+and the electricity will stop flowing.
+
+42
+00:01:43,780 --> 00:01:46,719
+That means one bad bulb will make all of the lights go out.
+
+43
+00:01:47,299 --> 00:01:49,620
+So if you want to fix a string light with a bad bulb,
+
+44
+00:01:49,620 --> 00:01:51,140
+the answer is really simple.
+
+45
+00:01:51,140 --> 00:01:53,659
+Just find the bad one and put a new one in!
+
+46
+00:01:57,019 --> 00:01:59,819
+So, do we have a spare bulb around here?
+
+47
+00:01:59,939 --> 00:02:01,060
+I'll get it for you.
+
+48
+00:02:01,219 --> 00:02:02,739
+I know where it is.
+
+49
+00:02:06,219 --> 00:02:07,340
+Tom Thomas!
+
+50
+00:02:07,659 --> 00:02:09,819
+Hold up Santa Claus for a while!
+
+51
+00:02:10,340 --> 00:02:14,060
+We need a little time to find and replace that bad light for you.
+
+52
+00:02:14,300 --> 00:02:15,300
+I'll try to.
+
+53
+00:02:17,099 --> 00:02:20,180
+Tom Thomas, Santa Claus is already here!
+
+54
+00:02:20,180 --> 00:02:22,140
+Ho-ho-ho!
+
+55
+00:02:22,740 --> 00:02:24,659
+I got one thing to do.
+
+56
+00:02:25,020 --> 00:02:27,260
+So, let's find the bad bulb!
+
+57
+00:02:28,939 --> 00:02:30,700
+OK, Papus, let's go!
+
+58
+00:02:31,700 --> 00:02:32,740
+Hmm. This one's working.
+
+59
+00:02:33,740 --> 00:02:35,260
+Maybe this one burned out.
+
+60
+00:02:35,700 --> 00:02:36,300
+Nope!
+
+61
+00:02:36,500 --> 00:02:37,300
+And that?
+
+62
+00:02:38,219 --> 00:02:39,500
+It lights fine.
+
+63
+00:02:39,580 --> 00:02:42,140
+Santa Claus is getting very hot out here.
+
+64
+00:02:42,140 --> 00:02:43,140
+Hold on!
+
+65
+00:02:44,020 --> 00:02:45,580
+Simka, what's up?
+
+66
+00:02:46,140 --> 00:02:49,340
+We checked all the bulbs but couldn't find a bad one.
+
+67
+00:02:50,180 --> 00:02:52,819
+Huh? I guess this year won't be magical.
+
+68
+00:02:53,680 --> 00:02:55,719
+Okay, Mom, just come on in.
+
+69
+00:02:56,280 --> 00:02:59,200
+Ho, ho, ho! Hello there, Tom Thomas.
+
+70
+00:02:59,840 --> 00:03:03,140
+So tell me now, have you been good all year?
+
+71
+00:03:03,480 --> 00:03:05,439
+Huh, why aren't the lights on the tree burning?
+
+72
+00:03:06,080 --> 00:03:07,700
+So then let's say it together.
+
+73
+00:03:08,200 --> 00:03:10,100
+One, two, three!
+
+74
+00:03:10,640 --> 00:03:10,980
+Ow!
+
+75
+00:03:11,980 --> 00:03:14,180
+Papus, I found one more bulb!
+
+76
+00:03:16,600 --> 00:03:18,500
+Here's the one that's not working.
+
+77
+00:03:19,460 --> 00:03:22,139
+One, two, three!
+
+78
+00:03:22,460 --> 00:03:24,620
+Lights light up the tree!
+
+79
+00:03:26,860 --> 00:03:29,099
+Huh? Now we need to replace this bulb with a new one.
+
+80
+00:03:29,340 --> 00:03:30,860
+So where's Masiya?
+
+81
+00:03:31,219 --> 00:03:34,060
+Show your light, oh tree!
+
+82
+00:03:36,699 --> 00:03:38,259
+Hurrah!
+
+83
+00:03:41,139 --> 00:03:42,539
+That was really hard!
+
+84
+00:03:42,780 --> 00:03:44,500
+I see you already got it shining.
+
+85
+00:03:44,699 --> 00:03:46,900
+But where did you manage to find a new bulb?
+
+86
+00:03:46,900 --> 00:03:49,539
+We've got Papus to act as the bulb!
+
+87
+00:03:50,780 --> 00:03:52,020
+Tideesh!
+
+88
+00:03:52,379 --> 00:03:53,340
+Tideesh!
+
+89
+00:03:54,020 --> 00:03:57,740
+Ah, what a hero! Pull me up so we can put this bulb in!
+
+90
+00:03:59,700 --> 00:04:00,900
+On Christmas Eve,
+
+91
+00:04:01,860 --> 00:04:03,020
+On Christmas Eve,
+
+92
+00:04:04,060 --> 00:04:05,259
+On Christmas Eve,
+
+93
+00:04:05,939 --> 00:04:07,659
+Our spirits light up
+
+94
+00:04:08,460 --> 00:04:09,460
+And on the tree,
+
+95
+00:04:10,620 --> 00:04:11,819
+And on the tree,
+
+96
+00:04:12,819 --> 00:04:14,700
+On Christmas Eve,
+
+97
+00:04:14,700 --> 00:04:16,460
+The lights burn brighter.
+
+98
+00:04:16,899 --> 00:04:20,539
+Every year when no one is expecting
+
+99
+00:04:20,539 --> 00:04:24,959
+From some place that no one could conceive
+
+100
+00:04:24,959 --> 00:04:29,620
+Appears a little miracle before us
+
+101
+00:04:29,620 --> 00:04:33,620
+Every year on Christmas Eve
+
+102
+00:04:33,620 --> 00:04:35,539
+On Christmas Eve
+
+103
+00:04:35,539 --> 00:04:36,839
+On Christmas Eve
+
+104
+00:04:36,839 --> 00:04:37,659
+On Christmas Eve
+
+105
+00:04:37,659 --> 00:04:38,879
+On Christmas Eve
+
+106
+00:04:38,879 --> 00:04:39,919
+The clock it seems
+
+107
+00:04:39,919 --> 00:04:40,939
+On Christmas Eve
+
+108
+00:04:40,939 --> 00:04:42,219
+Is ticking slower
+
+109
+00:04:42,219 --> 00:04:44,139
+And suddenly
+
+110
+00:04:44,139 --> 00:04:45,419
+On Christmas Eve
+
+111
+00:04:45,419 --> 00:04:46,139
+A miracle
+
+112
+00:04:46,139 --> 00:04:48,659
+On Christmas Eve, no one believes
+
+113
+00:04:48,659 --> 00:04:50,860
+Christmas comes out of nowhere
+
+114
+00:04:50,860 --> 00:04:55,439
+Every year when no one is expecting
+
+115
+00:04:55,439 --> 00:04:59,779
+From some place that no one could conceive
+
+116
+00:04:59,779 --> 00:05:04,800
+Appears a little miracle before us
+
+117
+00:05:04,800 --> 00:05:08,719
+Every year on Christmas Eve
+
+118
+00:05:08,719 --> 00:05:12,000
+On Christmas Eve, the clock
+
