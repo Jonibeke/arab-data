@@ -32,6 +32,7 @@ const data = {
                     num: 1,
                     title: "العتلة",
                     about: "",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/001.js",
                     img:      "https://arab-data.pages.dev/arab%20tili/fixies/img/001.jpg",
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/001.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/001.srt",
@@ -65,6 +66,7 @@ const data = {
                     video:      "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/002.mp4",
                     subtitle:   "https://arab-data.pages.dev/arab%20tili/fixies/sub/002.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/002.txt",
+                    mashq:    "https://arab-data.pages.dev/arab%20tili/fixies/mashq/002.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
