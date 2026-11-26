@@ -32,7 +32,6 @@ const data = {
                     num: 1,
                     title: "العتلة",
                     about: "",
-                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/001.js",
                     img:      "https://arab-data.pages.dev/arab%20tili/fixies/img/001.jpg",
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/001.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/001.srt",
@@ -43,6 +42,7 @@ const data = {
                     // bo'lsa hech qanday xatosiz, oddiy natija bilan cheklanadi.
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/001.txt",
                     // testIzoh: "https://arab-data.pages.dev/arab%20tili/fixies/tests/at-Tanal_testlar_izoh.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/001.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -66,7 +66,7 @@ const data = {
                     video:      "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/002.mp4",
                     subtitle:   "https://arab-data.pages.dev/arab%20tili/fixies/sub/002.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/002.txt",
-                    mashq:    "https://arab-data.pages.dev/arab%20tili/fixies/mashq/002.js",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/002.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -90,6 +90,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/003.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/003.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/003.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/003.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -113,6 +114,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/004.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/004.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/004.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/004.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -136,6 +138,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/005.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/005.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/005.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/005.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -3133,9 +3136,9 @@ const data = {
                     title: "The Drain",
                     about: "",
                     img:      "",
-                    mashq: "https://arab-data.pages.dev/inglis%20tili/fiksiz/mashq/001A.js",
                     video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/002%20-%20The%20Drain.mp4",
                     subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/002%20-%20The%20Drain.srt",
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/fiksiz/mashq/001.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3164,12 +3167,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/002P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/002P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/002P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/002C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/002C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/002C.mp3"
                         }
                     ]
                 },
@@ -3186,12 +3183,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/003P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/003P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/003P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/003C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/003C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/003C.mp3"
                         }
                     ]
                 },
@@ -3208,12 +3199,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/004P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/004P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/004P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/004C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/004C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/004C.mp3"
                         }
                     ]
                 },
@@ -3230,12 +3215,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/005P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/005P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/005P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/005C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/005C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/005C.mp3"
                         }
                     ]
                 },
@@ -3252,12 +3231,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/006P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/006P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/006P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/006C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/006C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/006C.mp3"
                         }
                     ]
                 },
@@ -3274,12 +3247,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/007P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/007P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/007P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/007C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/007C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/007C.mp3"
                         }
                     ]
                 },
@@ -3296,12 +3263,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/008P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/008P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/008P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/008C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/008C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/008C.mp3"
                         }
                     ]
                 },
@@ -3318,12 +3279,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/009P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/009P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/009P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/009C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/009C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/009C.mp3"
                         }
                     ]
                 },
@@ -3340,12 +3295,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/010P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/010P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/010P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/010C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/010C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/010C.mp3"
                         }
                     ]
                 },
@@ -3362,12 +3311,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/011P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/011P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/011P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/011C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/011C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/011C.mp3"
                         }
                     ]
                 },
@@ -3384,12 +3327,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/012P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/012P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/012P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/012C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/012C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/012C.mp3"
                         }
                     ]
                 },
@@ -3406,12 +3343,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/013P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/013P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/013P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/013C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/013C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/013C.mp3"
                         }
                     ]
                 },
@@ -3428,12 +3359,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/014P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/014P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/014P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/014C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/014C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/014C.mp3"
                         }
                     ]
                 },
@@ -3450,12 +3375,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/015P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/015P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/015P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/015C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/015C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/015C.mp3"
                         }
                     ]
                 },
@@ -3472,12 +3391,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/016P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/016P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/016P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/016C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/016C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/016C.mp3"
                         }
                     ]
                 },
@@ -3494,12 +3407,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/017P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/017P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/017P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/017C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/017C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/017C.mp3"
                         }
                     ]
                 },
@@ -3516,12 +3423,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/018P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/018P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/018P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/018C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/018C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/018C.mp3"
                         }
                     ]
                 },
@@ -3538,12 +3439,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/019P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/019P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/019P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/019C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/019C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/019C.mp3"
                         }
                     ]
                 },
@@ -3560,12 +3455,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/020P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/020P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/020P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/020C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/020C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/020C.mp3"
                         }
                     ]
                 },
@@ -3582,12 +3471,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/021P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/021P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/021P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/021C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/021C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/021C.mp3"
                         }
                     ]
                 },
@@ -3604,12 +3487,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/022P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/022P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/022P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/022C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/022C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/022C.mp3"
                         }
                     ]
                 },
@@ -3626,12 +3503,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/023P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/023P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/023P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/023C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/023C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/023C.mp3"
                         }
                     ]
                 },
@@ -3648,12 +3519,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/024P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/024P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/024P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/024C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/024C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/024C.mp3"
                         }
                     ]
                 },
@@ -3670,12 +3535,6 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/025P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/025P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/025P.mp3"
-                        },
-                        {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/025C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/025C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/025C.mp3"
                         }
                     ]
                 },
@@ -3692,12 +3551,422 @@ const data = {
                             lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/026P.js",
                             audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/026P.js",
                             audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/026P.mp3"
-                        },
+                        }
+                    ]
+                },
+                {
+                    num: 27,
+                    title: "The Compass",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/028%20-%20The%20Compass.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/028_-_The_Compass.srt",
+                    analyses: [
                         {
-                            label:      "Tahlil 2",
-                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/026C.js",
-                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/026C.js",
-                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/026C.mp3"
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/027P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/027P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/027P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 28,
+                    title: "The Hair Dryer",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/029%20-%20The%20Hair%20Dryer.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/029_-_The_Hair_Dryer.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/028P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/028P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/028P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 29,
+                    title: "The Robot",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/030%20-%20The%20Robot.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/030_-_The_Robot.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/029P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/029P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/029P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 30,
+                    title: "The Solar Battery",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/031%20-%20The%20Solar%20Battery.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/031_-_The_Solar_Battery.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/030P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/030P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/030P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 31,
+                    title: "The Magic Wand",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/032%20-%20The%20Magic%20Wand.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/032_-_The_Magic_Wand.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/031P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/031P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/031P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 32,
+                    title: "The Ship in a Bottle",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/033%20-%20The%20Ship%20in%20a%20Bottle.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/033_-_The_Ship_in_a_Bottle.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/032P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/032P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/032P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 33,
+                    title: "The String Lights",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/034%20-%20The%20String%20Lights.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/034_-_The_String_Lights.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/033P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/033P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/033P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 34,
+                    title: "The Whipped Cream",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/035%20-%20The%20Whipped%20Cream.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/035_-_The_Whipped_Cream.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/034P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/034P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/034P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 35,
+                    title: "The Vacuum",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/036%20-%20The%20Vacuum.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/036_-_The_Vacuum.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/035P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/035P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/035P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 36,
+                    title: "The Cartoon",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/037%20-%20The%20Cartoon.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/037_-_The_Cartoon.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/036P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/036P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/036P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 37,
+                    title: "The Cell Phone",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/038%20-%20The%20Cell%20Phone.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/038_-_The_Cell_Phone.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/037P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/037P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/037P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 38,
+                    title: "The Zipper",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/039%20-%20The%20Zipper.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/039_-_The_Zipper.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/038P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/038P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/038P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 39,
+                    title: "The Magnifying Glass",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/040%20-%20The%20Magnifying%20Glass.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/040_-_The_Magnifying_Glass.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/039P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/039P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/039P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 40,
+                    title: "The Night Light",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/041%20-%20The%20Night%20Light.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/041_-_The_Night_Light.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/040P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/040P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/040P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 41,
+                    title: "Paper",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/042%20-%20Paper.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/042_-_Paper.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/041P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/041P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/041P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 42,
+                    title: "The Alarm",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/043%20-%20The%20Alarm.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/043_-_The_Alarm.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/042P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/042P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/042P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 43,
+                    title: "The Mixer",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/044%20-%20The%20Mixer.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/044_-_The_Mixer.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/043P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/043P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/043P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 44,
+                    title: "The Thermos",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/045%20-%20The%20Thermos.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/045_-_The_Thermos.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/044P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/044P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/044P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 45,
+                    title: "The Scale",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/046%20-%20The%20Scale.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/046_-_The_Scale.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/045P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/045P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/045P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 46,
+                    title: "The Internet",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/047%20-%20The%20Internet.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/047_-_The_Internet.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/046P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/046P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/046P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 47,
+                    title: "The Piggy Bank",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/048%20-%20The%20Piggy%20Bank.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/048_-_The_Piggy_Bank.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/047P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/047P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/047P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 48,
+                    title: "The Can",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/049%20-%20The%20Can.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/049_-_The_Can.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/048P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/048P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/048P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 49,
+                    title: "The Microphone",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/050%20-%20The%20Microphone.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/050_-_The_Microphone.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/049P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/049P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/049P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 50,
+                    title: "Candy",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/051%20-%20Candy.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/051_-_Candy.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/050P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/050P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/050P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 51,
+                    title: "The Mirror",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/052%20-%20The%20Mirror.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/052_-_The_Mirror.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/051P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/051P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/051P.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 52,
+                    title: "The Lie Detector",
+                    about: "",
+                    img:      "",
+                    video:    "https://pub-2c1e2434fdce4f429834edfe2eb19a51.r2.dev/videos/fixies/053%20-%20The%20Lie%20Detector.mp4",
+                    subtitle: "https://arab-data.pages.dev/inglis%20tili/fiksiz/srt/053_-_The_Lie_Detector.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://arab-data.pages.dev/inglis%20tili/fiksiz/lessons/052P.js",
+                            audioTimes: "https://arab-data.pages.dev/inglis%20tili/fiksiz/audio_times/052P.js",
+                            audio:      "https://pub-ef0ed6751b2649c1bdd92bb062e1f524.r2.dev/fixies-t-a/052P.mp3"
                         }
                     ]
                 }

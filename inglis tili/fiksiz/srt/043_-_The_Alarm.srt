@@ -1,0 +1,360 @@
+1
+00:00:00,000 --> 00:00:03,080
+The Alarm
+
+2
+00:00:03,080 --> 00:00:07,060
+Hey there! I'm back!
+
+3
+00:00:07,960 --> 00:00:08,480
+Yoo-hoo!
+
+4
+00:00:11,000 --> 00:00:14,339
+Wait! My chocolate bunny! It was standing right here!
+
+5
+00:00:14,480 --> 00:00:15,519
+What's this, a dog?
+
+6
+00:00:15,660 --> 00:00:17,420
+Not that one, another one!
+
+7
+00:00:17,500 --> 00:00:20,080
+I had two bunnies. I just got them as a present.
+
+8
+00:00:20,359 --> 00:00:22,820
+You had two bunnies? Are you sure of that?
+
+9
+00:00:22,820 --> 00:00:27,080
+Of course! You think I don't know my ones from my twos?
+
+10
+00:00:27,359 --> 00:00:29,600
+Huh. Then someone stole one.
+
+11
+00:00:30,000 --> 00:00:31,719
+Unless, uh… unless…
+
+12
+00:00:31,900 --> 00:00:33,000
+Oh!
+
+13
+00:00:33,079 --> 00:00:34,759
+You went and ate it yourself!
+
+14
+00:00:34,759 --> 00:00:35,480
+Me?
+
+15
+00:00:35,600 --> 00:00:37,719
+How come I don't remember anything about it?
+
+16
+00:00:37,719 --> 00:00:40,039
+Maybe you're a sleepwalker!
+
+17
+00:00:40,120 --> 00:00:41,799
+What is a sleepwalker?
+
+18
+00:00:42,039 --> 00:00:46,039
+Someone who gets up from his bed at night without waking up.
+
+19
+00:00:46,120 --> 00:00:50,320
+He crosses the room, eats one of his chocolate bunnies,
+
+20
+00:00:50,400 --> 00:00:52,679
+and doesn't remember a thing in the morning.
+
+21
+00:00:52,679 --> 00:00:55,280
+But in the morning the bunny was still there.
+
+22
+00:00:55,439 --> 00:00:56,200
+Yeah?
+
+23
+00:00:56,439 --> 00:00:57,039
+Huh.
+
+24
+00:00:57,799 --> 00:00:59,039
+How about…
+
+25
+00:00:59,039 --> 00:01:01,159
+Your mother, could she have taken it?
+
+26
+00:01:01,519 --> 00:01:04,099
+She doesn't like when you're eating too much candy.
+
+27
+00:01:04,319 --> 00:01:05,359
+No, she doesn't.
+
+28
+00:01:05,500 --> 00:01:07,920
+She says that candy is terrible for my teeth.
+
+29
+00:01:08,000 --> 00:01:11,219
+And so, to save your teeth from these sweets,
+
+30
+00:01:11,439 --> 00:01:14,219
+she snuck quietly into your room,
+
+31
+00:01:14,760 --> 00:01:16,200
+snatched one of the rabbits,
+
+32
+00:01:16,519 --> 00:01:18,060
+and ate it.
+
+33
+00:01:18,219 --> 00:01:20,960
+But Mom's the one who gave them to me as a present.
+
+34
+00:01:21,780 --> 00:01:24,060
+And so why would she take it?
+
+35
+00:01:24,319 --> 00:01:24,719
+Yeah?
+
+36
+00:01:25,400 --> 00:01:26,500
+Then I just don't know.
+
+37
+00:01:26,799 --> 00:01:27,859
+Well, I do.
+
+38
+00:01:27,859 --> 00:01:30,140
+I think it was your father.
+
+39
+00:01:30,459 --> 00:01:32,959
+He wouldn't steal it. We know he's allergic to chocolate.
+
+40
+00:01:33,819 --> 00:01:36,200
+Next he'll tell us how the fish took it.
+
+41
+00:01:36,340 --> 00:01:42,359
+You know, I always thought there was something fishy about those fish.
+
+42
+00:01:43,260 --> 00:01:45,000
+No doubt about it.
+
+43
+00:01:45,700 --> 00:01:47,379
+They stole the bunny.
+
+44
+00:01:52,420 --> 00:01:55,460
+Uh-huh. And then they hid it in their aquarium.
+
+45
+00:01:55,459 --> 00:01:59,059
+Ha-ha-ha-ha! Nolik, that's funny!
+
+46
+00:01:59,659 --> 00:02:00,939
+You know what, Tom Thomas?
+
+47
+00:02:01,019 --> 00:02:04,099
+You need to protect that other chocolate hair.
+
+48
+00:02:04,179 --> 00:02:05,179
+Exactly!
+
+49
+00:02:05,259 --> 00:02:06,939
+It has to be eaten right away.
+
+50
+00:02:07,019 --> 00:02:08,780
+Now, before it disappears.
+
+51
+00:02:08,939 --> 00:02:11,579
+Just wait a little. You don't have to eat it.
+
+52
+00:02:11,780 --> 00:02:13,379
+Let's think of something else.
+
+53
+00:02:13,699 --> 00:02:16,780
+Of course! We need a security alarm!
+
+54
+00:02:16,900 --> 00:02:17,900
+Need what?
+
+55
+00:02:17,900 --> 00:02:21,700
+The Alarm
+
+56
+00:02:21,700 --> 00:02:27,700
+The alarm was invented to keep houses, cars, and other valuable things safe and secure.
+
+57
+00:02:27,900 --> 00:02:34,500
+The simplest alarm is a siren or light bulb that is connected by wires to a door or window.
+
+58
+00:02:35,700 --> 00:02:39,300
+When someone tries to open the door that has an alarm on it,
+
+59
+00:02:39,500 --> 00:02:44,300
+the alarm goes off, making the siren howl and the light flash.
+
+60
+00:02:45,020 --> 00:02:48,780
+Alarms can also be set up to call the police if they go off.
+
+61
+00:02:52,780 --> 00:02:53,580
+Super!
+
+62
+00:02:54,140 --> 00:02:57,020
+But where can we get ourselves a security alarm?
+
+63
+00:02:57,260 --> 00:03:00,460
+You have an electronic construction kit, remember?
+
+64
+00:03:00,580 --> 00:03:01,460
+You're right!
+
+65
+00:03:01,660 --> 00:03:03,140
+Then bring it over here.
+
+66
+00:03:09,460 --> 00:03:10,939
+Nolik, help me!
+
+67
+00:03:29,000 --> 00:03:31,640
+Tideesh is the Fixies' victory call.
+
+68
+00:03:31,640 --> 00:03:35,980
+When a job is well done and we Fixies are proud of our work,
+
+69
+00:03:36,320 --> 00:03:39,840
+we exclaim, Tideesh, and raise up our hand
+
+70
+00:03:39,840 --> 00:03:42,540
+with our thumb and first two fingers sticking out.
+
+71
+00:03:42,760 --> 00:03:44,100
+You want to know what it means?
+
+72
+00:03:44,300 --> 00:03:45,820
+It's very simple.
+
+73
+00:03:46,020 --> 00:03:50,340
+Fixies love solving problems and fixing things that are broken.
+
+74
+00:03:50,540 --> 00:03:53,540
+And do you know what you need to do to solve a problem?
+
+75
+00:03:53,860 --> 00:03:56,219
+First, you need to find out what's broken.
+
+76
+00:03:56,300 --> 00:03:58,660
+Second, understand why it broke.
+
+77
+00:03:58,740 --> 00:04:02,220
+And third, repair what's broken so it works again.
+
+78
+00:04:02,300 --> 00:04:05,900
+So do what the Fixies do and first, find it.
+
+79
+00:04:05,980 --> 00:04:08,780
+Second, understand it. And third, fix it!
+
+80
+00:04:09,020 --> 00:04:10,100
+Tideesh!
+
+81
+00:04:10,740 --> 00:04:13,780
+It really is a great word and it sounds funny.
+
+82
+00:04:13,780 --> 00:04:16,579
+But we Fixies surely like it a lot!
+
+83
+00:04:18,579 --> 00:04:21,379
+Well, Tom Thomas, turn on the alarm!
+
+84
+00:04:21,500 --> 00:04:23,500
+You sure the alarm will work?
+
+85
+00:04:23,620 --> 00:04:25,740
+I'm sure! Without a doubt!
+
+86
+00:04:38,600 --> 00:04:39,800
+So…
+
+87
+00:04:50,800 --> 00:04:52,699
+You're under arrest!
+
+88
+00:04:54,139 --> 00:04:54,939
+Freeze!
+
+89
+00:05:00,299 --> 00:05:01,699
+Chewsocka?
+
+90
+00:05:02,299 --> 00:05:04,299
+Why are you stealing my chocolate?
+
