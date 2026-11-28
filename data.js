@@ -31,6 +31,8 @@ const data = {
                 {
                     num: 1,
                     title: "العتلة",
+                    kirish: "qulf", 
+                    guruh: "dars1",
                     about: "",
                     img:      "https://arab-data.pages.dev/arab%20tili/fixies/img/001.jpg",
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/001.mp4",
