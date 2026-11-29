@@ -3027,6 +3027,7 @@ const data = {
             language: "arab-tili",
             title: "قرآن",
             type: "book",
+            tur: "maxfiy",
             img: "https://arab-data.pages.dev/arab%20tili/img/playlist3.jpg",
             meta: "daraja: B2-C1",
             episodes: [
@@ -6282,6 +6283,7 @@ const data = {
             language: "ingliz-tili",
             title: "4000 Words 6",
             type: "book",
+            tur: "yopiq",
             img: "https://arab-data.pages.dev/inglis%20tili/img/4000_6.jpg",
             meta: "daraja: B2-C1",
             episodes: [
