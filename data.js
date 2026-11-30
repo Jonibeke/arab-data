@@ -31,8 +31,8 @@ const data = {
                 {
                     num: 1,
                     title: "العتلة",
-                    kirish: "qulf", 
-                    guruh: "dars1",
+                    // kirish: "qulf", 
+                    // guruh: "dars1",
                     about: "",
                     img:      "https://arab-data.pages.dev/arab%20tili/fixies/img/001.jpg",
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/001.mp4",
@@ -164,6 +164,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/006.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/006.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/006.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/006.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -187,6 +188,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/007.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/007.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/007.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/007.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -210,6 +212,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/008.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/008.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/008.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/008.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -233,6 +236,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/009.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/009.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/009.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/009.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -256,6 +260,7 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/010.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/fixies/sub/010.srt",
                     test:     "https://arab-data.pages.dev/arab%20tili/fixies/tests/010.txt",
+                    mashq: "https://arab-data.pages.dev/arab%20tili/fixies/mashq/010.js",
                     analyses: [
                         {
                             label:      "Tahlil A",
@@ -3990,6 +3995,7 @@ const data = {
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2001.mp3" },
                     clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/01A.js",
                     analyses: [
                         {
                             label: "Tahlil",
@@ -4005,6 +4011,7 @@ const data = {
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2002.mp3" },
                     clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/02A.js",
                     analyses: [
                         {
                             label: "Tahlil",
@@ -4021,6 +4028,7 @@ const data = {
                     clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     reviewAudio: "learn_la/7",
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/03A.js",
                     analyses: [
                         {
                             label: "Tahlil",
@@ -4037,6 +4045,7 @@ const data = {
                     clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     reviewAudio: "learn_la/8",
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/04A.js",
                     analyses: [
                         {
                             label: "Tahlil",
@@ -4052,6 +4061,7 @@ const data = {
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2005.mp3" },
                     clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/05A.js",
                     analyses: [
                         {
                             label: "Tahlil",
@@ -4067,6 +4077,7 @@ const data = {
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2006.mp3" },
                     clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/06A.js",
                     analyses: [
                         {
                             label: "Tahlil",
@@ -4082,6 +4093,7 @@ const data = {
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2007.mp3" },
                     clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/07A.js",
                     analyses: [
                         {
                             label: "Tahlil",
