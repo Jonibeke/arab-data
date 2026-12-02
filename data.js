@@ -31,8 +31,8 @@ const data = {
                 {
                     num: 1,
                     title: "العتلة",
-                    kirish: "qulf", 
-                    guruh: "dars1",
+                    // kirish: "qulf", 
+                    // guruh: "dars1",
                     about: "",
                     img:      "https://arab-data.pages.dev/arab%20tili/fixies/img/001.jpg",
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/fixies/001.mp4",
@@ -3017,6 +3017,161 @@ const data = {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/ajaib/les/naim_dunyaA.js",
                             audioTimes: "https://arab-data.pages.dev/arab%20tili/ajaib/aud_tim/naim_dunyaA.js",
+                            audio:      ""
+                        }
+                    ]
+                }
+            ]
+        },
+
+        {
+            id: "insha",
+            language: "arab-tili",
+            title: "CEFR Insho",
+            type: "book",
+            img: "https://css-bde.pages.dev/arab/img/insha_2.jpg",
+            meta: "daraja: B2-C1",
+            episodes: [
+                {
+                    num: 1,
+                    title: "التعليم الجامعي الحضوري والتعليم الإلكتروني",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/01.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/01.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 2,
+                    title: "الذكاء الاصطناعي ومستقبل الوظائف",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/02.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/02.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 3,
+                    title: "العمل داخل الوطن أم الهجرة إلى الخارج؟",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/03.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/03.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 4,
+                    title: "التعليم التقليدي أم التعليم عبر الإنترنت؟",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/04.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/04.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 5,
+                    title: "عمل المرأة والتوازن بين الحياة المهنية والأسرية",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/05.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/05.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 6,
+                    title: "التلوث البيئي: مسؤولية الدولة أم الفرد؟",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/06.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/06.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 7,
+                    title: "الإعلانات بين دعم الاقتصاد وتشجيع الاستهلاك المفرط",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/07.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/07.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 8,
+                    title: "هجرة العقول بين الخسارة الوطنية وفرص التطور",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/08.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/08.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 9,
+                    title: "وسائل التواصل الاجتماعي ووسائل الإعلام التقليدية",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/09.wav" },
+                    audioBookTimes: { "reader-1": "" },
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/insho/les/09.js",
+                            audioTimes: "",
                             audio:      ""
                         }
                     ]
