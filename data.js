@@ -3043,6 +3043,7 @@ const data = {
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/01.js",
+                            layout:      "https://css-bde.pages.dev/arab/insho/lay/01.js",
                             audioTimes: "",
                             audio:      ""
                         }
