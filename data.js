@@ -3037,15 +3037,15 @@ const data = {
                     title: "التعليم الجامعي الحضوري والتعليم الإلكتروني",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/01.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/01.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/01.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/01.js",
-                            layout:      "https://css-bde.pages.dev/arab/insho/lay/01.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/01.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/01.mp3"
                         }
                     ]
                 },
@@ -3054,14 +3054,15 @@ const data = {
                     title: "الذكاء الاصطناعي ومستقبل الوظائف",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/02.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/02.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/02.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/02.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/02.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/02.mp3"
                         }
                     ]
                 },
@@ -3070,14 +3071,15 @@ const data = {
                     title: "العمل داخل الوطن أم الهجرة إلى الخارج؟",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/03.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/03.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/03.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/03.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/03.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/03.mp3"
                         }
                     ]
                 },
@@ -3086,14 +3088,15 @@ const data = {
                     title: "التعليم التقليدي أم التعليم عبر الإنترنت؟",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/04.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/04.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/04.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/04.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/04.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/04.mp3"
                         }
                     ]
                 },
@@ -3102,14 +3105,15 @@ const data = {
                     title: "عمل المرأة والتوازن بين الحياة المهنية والأسرية",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/05.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/05.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/05.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/05.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/05.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/05.mp3"
                         }
                     ]
                 },
@@ -3118,14 +3122,15 @@ const data = {
                     title: "التلوث البيئي: مسؤولية الدولة أم الفرد؟",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/06.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/06.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/06.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/06.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/06.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/06.mp3"
                         }
                     ]
                 },
@@ -3134,14 +3139,15 @@ const data = {
                     title: "الإعلانات بين دعم الاقتصاد وتشجيع الاستهلاك المفرط",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/07.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/07.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/07.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/07.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/07.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/07.mp3"
                         }
                     ]
                 },
@@ -3150,14 +3156,15 @@ const data = {
                     title: "هجرة العقول بين الخسارة الوطنية وفرص التطور",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/08.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/08.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/08.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/08.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/08.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/08.mp3"
                         }
                     ]
                 },
@@ -3166,14 +3173,44 @@ const data = {
                     title: "وسائل التواصل الاجتماعي ووسائل الإعلام التقليدية",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-e6aa18b019d54c9dacc7bee3d883dc20.r2.dev/audio/insho/audio/09.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/09.wav" },
+                    layout: "https://css-bde.pages.dev/arab/insho/lay/09.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/09.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/09.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/09.mp3"
+                        }
+                    ]
+                }
+            ]
+        },
+
+        {
+            id: "miftah",
+            language: "arab-tili",
+            title: "مفتاح العربية",
+            type: "book",
+            tur: "maxfiy",
+            img: "https://css-bde.pages.dev/arab/img/miftahqb2.jpg",
+            meta: "القراءة والكتابة B2",
+            episodes: [
+                {
+                    num: 1,
+                    title: "الوحدة 1 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/1_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/1_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/1_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/1_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/1_1.mp3"
                         }
                     ]
                 }
@@ -4149,7 +4186,6 @@ const data = {
                     num: 1,
                     title: "Unit 1",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2001.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/01A.js",
                     analyses: [
@@ -4165,7 +4201,6 @@ const data = {
                     num: 2,
                     title: "Unit 2",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2002.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/02A.js",
                     analyses: [
@@ -4181,7 +4216,6 @@ const data = {
                     num: 3,
                     title: "Unit 3",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2003.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     reviewAudio: "learn_la/7",
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/03A.js",
@@ -4198,7 +4232,6 @@ const data = {
                     num: 4,
                     title: "Unit 4",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2004.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     reviewAudio: "learn_la/8",
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/04A.js",
@@ -4215,7 +4248,6 @@ const data = {
                     num: 5,
                     title: "Unit 5",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2005.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/05A.js",
                     analyses: [
@@ -4231,7 +4263,6 @@ const data = {
                     num: 6,
                     title: "Unit 6",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2006.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/06A.js",
                     analyses: [
@@ -4247,7 +4278,6 @@ const data = {
                     num: 7,
                     title: "Unit 7",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2007.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/07A.js",
                     analyses: [
@@ -4263,7 +4293,6 @@ const data = {
                     num: 8,
                     title: "Unit 8",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2008.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4278,7 +4307,6 @@ const data = {
                     num: 9,
                     title: "Unit 9",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2009.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4293,7 +4321,6 @@ const data = {
                     num: 10,
                     title: "Unit 10",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2010.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4308,7 +4335,6 @@ const data = {
                     num: 11,
                     title: "Unit 11",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2011.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4323,7 +4349,6 @@ const data = {
                     num: 12,
                     title: "Unit 12",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2012.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4338,7 +4363,6 @@ const data = {
                     num: 13,
                     title: "Unit 13",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2013.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4353,7 +4377,6 @@ const data = {
                     num: 14,
                     title: "Unit 14",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2014.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4368,7 +4391,6 @@ const data = {
                     num: 15,
                     title: "Unit 15",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2015.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4383,7 +4405,6 @@ const data = {
                     num: 16,
                     title: "Unit 16",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2016.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4398,7 +4419,6 @@ const data = {
                     num: 17,
                     title: "Unit 17",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2017.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4413,7 +4433,6 @@ const data = {
                     num: 18,
                     title: "Unit 18",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2018.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4428,7 +4447,6 @@ const data = {
                     num: 19,
                     title: "Unit 19",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2019.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4443,7 +4461,6 @@ const data = {
                     num: 20,
                     title: "Unit 20",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2020.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4458,7 +4475,6 @@ const data = {
                     num: 21,
                     title: "Unit 21",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2021.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4473,7 +4489,6 @@ const data = {
                     num: 22,
                     title: "Unit 22",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2022.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4488,7 +4503,6 @@ const data = {
                     num: 23,
                     title: "Unit 23",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2023.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4503,7 +4517,6 @@ const data = {
                     num: 24,
                     title: "Unit 24",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2024.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4518,7 +4531,6 @@ const data = {
                     num: 25,
                     title: "Unit 25",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2025.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4533,7 +4545,6 @@ const data = {
                     num: 26,
                     title: "Unit 26",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2026.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4548,7 +4559,6 @@ const data = {
                     num: 27,
                     title: "Unit 27",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2027.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4563,7 +4573,6 @@ const data = {
                     num: 28,
                     title: "Unit 28",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2028.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4578,7 +4587,6 @@ const data = {
                     num: 29,
                     title: "Unit 29",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2029.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4593,7 +4601,6 @@ const data = {
                     num: 30,
                     title: "Unit 30",
                     audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2030.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4618,7 +4625,6 @@ const data = {
                     num: 1,
                     title: "Unit 1",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/01.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4633,7 +4639,6 @@ const data = {
                     num: 2,
                     title: "Unit 2",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/02.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4648,7 +4653,6 @@ const data = {
                     num: 3,
                     title: "Unit 3",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/03.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4663,7 +4667,6 @@ const data = {
                     num: 4,
                     title: "Unit 4",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/04.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4678,7 +4681,6 @@ const data = {
                     num: 5,
                     title: "Unit 5",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/05.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4693,7 +4695,6 @@ const data = {
                     num: 6,
                     title: "Unit 6",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/06.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4708,7 +4709,6 @@ const data = {
                     num: 7,
                     title: "Unit 7",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/07.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4723,7 +4723,6 @@ const data = {
                     num: 8,
                     title: "Unit 8",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/08.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4738,7 +4737,6 @@ const data = {
                     num: 9,
                     title: "Unit 9",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/09.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4753,7 +4751,6 @@ const data = {
                     num: 10,
                     title: "Unit 10",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/10.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4768,7 +4765,6 @@ const data = {
                     num: 11,
                     title: "Unit 11",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/11.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4783,7 +4779,6 @@ const data = {
                     num: 12,
                     title: "Unit 12",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/12.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4798,7 +4793,6 @@ const data = {
                     num: 13,
                     title: "Unit 13",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/13.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4813,7 +4807,6 @@ const data = {
                     num: 14,
                     title: "Unit 14",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/14.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4828,7 +4821,6 @@ const data = {
                     num: 15,
                     title: "Unit 15",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/15.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4843,7 +4835,6 @@ const data = {
                     num: 16,
                     title: "Unit 16",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/16.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4858,7 +4849,6 @@ const data = {
                     num: 17,
                     title: "Unit 17",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/17.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4873,7 +4863,6 @@ const data = {
                     num: 18,
                     title: "Unit 18",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/18.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4888,7 +4877,6 @@ const data = {
                     num: 19,
                     title: "Unit 19",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/19.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4903,7 +4891,6 @@ const data = {
                     num: 20,
                     title: "Unit 20",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/20.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4918,7 +4905,6 @@ const data = {
                     num: 21,
                     title: "Unit 21",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/21.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4933,7 +4919,6 @@ const data = {
                     num: 22,
                     title: "Unit 22",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/22.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4948,7 +4933,6 @@ const data = {
                     num: 23,
                     title: "Unit 23",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/23.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4963,7 +4947,6 @@ const data = {
                     num: 24,
                     title: "Unit 24",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/24.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4978,7 +4961,6 @@ const data = {
                     num: 25,
                     title: "Unit 25",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/25.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4993,7 +4975,6 @@ const data = {
                     num: 26,
                     title: "Unit 26",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/26.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5008,7 +4989,6 @@ const data = {
                     num: 27,
                     title: "Unit 27",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/27.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5023,7 +5003,6 @@ const data = {
                     num: 28,
                     title: "Unit 28",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/28.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5038,7 +5017,6 @@ const data = {
                     num: 29,
                     title: "Unit 29",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/29.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5053,7 +5031,6 @@ const data = {
                     num: 30,
                     title: "Unit 30",
                     audioBook: { "Reader": "https://ia600106.us.archive.org/27/items/4000-essential-english-words-2/30.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5078,7 +5055,6 @@ const data = {
                     num: 1,
                     title: "Unit 1",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/01.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5093,7 +5069,6 @@ const data = {
                     num: 2,
                     title: "Unit 2",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/02.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5108,7 +5083,6 @@ const data = {
                     num: 3,
                     title: "Unit 3",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/03.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5123,7 +5097,6 @@ const data = {
                     num: 4,
                     title: "Unit 4",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/04.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5138,7 +5111,6 @@ const data = {
                     num: 5,
                     title: "Unit 5",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/05.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5153,7 +5125,6 @@ const data = {
                     num: 6,
                     title: "Unit 6",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/06.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5168,7 +5139,6 @@ const data = {
                     num: 7,
                     title: "Unit 7",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/07.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5183,7 +5153,6 @@ const data = {
                     num: 8,
                     title: "Unit 8",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/08.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5198,7 +5167,6 @@ const data = {
                     num: 9,
                     title: "Unit 9",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/09.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5213,7 +5181,6 @@ const data = {
                     num: 10,
                     title: "Unit 10",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/10.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5228,7 +5195,6 @@ const data = {
                     num: 11,
                     title: "Unit 11",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/11.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5243,7 +5209,6 @@ const data = {
                     num: 12,
                     title: "Unit 12",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/12.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5258,7 +5223,6 @@ const data = {
                     num: 13,
                     title: "Unit 13",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/13.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5273,7 +5237,6 @@ const data = {
                     num: 14,
                     title: "Unit 14",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/14.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5288,7 +5251,6 @@ const data = {
                     num: 15,
                     title: "Unit 15",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/15.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5303,7 +5265,6 @@ const data = {
                     num: 16,
                     title: "Unit 16",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/16.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5318,7 +5279,6 @@ const data = {
                     num: 17,
                     title: "Unit 17",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/17.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5333,7 +5293,6 @@ const data = {
                     num: 18,
                     title: "Unit 18",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/18.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5348,7 +5307,6 @@ const data = {
                     num: 19,
                     title: "Unit 19",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/19.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5363,7 +5321,6 @@ const data = {
                     num: 20,
                     title: "Unit 20",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/20.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5378,7 +5335,6 @@ const data = {
                     num: 21,
                     title: "Unit 21",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/21.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5393,7 +5349,6 @@ const data = {
                     num: 22,
                     title: "Unit 22",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/22.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5408,7 +5363,6 @@ const data = {
                     num: 23,
                     title: "Unit 23",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/23.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5423,7 +5377,6 @@ const data = {
                     num: 24,
                     title: "Unit 24",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/24.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5438,7 +5391,6 @@ const data = {
                     num: 25,
                     title: "Unit 25",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/25.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5453,7 +5405,6 @@ const data = {
                     num: 26,
                     title: "Unit 26",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/26.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5468,7 +5419,6 @@ const data = {
                     num: 27,
                     title: "Unit 27",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/27.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5483,7 +5433,6 @@ const data = {
                     num: 28,
                     title: "Unit 28",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/28.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5498,7 +5447,6 @@ const data = {
                     num: 29,
                     title: "Unit 29",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/29.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5513,7 +5461,6 @@ const data = {
                     num: 30,
                     title: "Unit 30",
                     audioBook: { "Reader": "https://ia601009.us.archive.org/5/items/4000-essential-english-words-3-1/30.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5538,7 +5485,6 @@ const data = {
                     num: 1,
                     title: "Unit 1",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/01.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5553,7 +5499,6 @@ const data = {
                     num: 2,
                     title: "Unit 2",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/02.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5568,7 +5513,6 @@ const data = {
                     num: 3,
                     title: "Unit 3",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/03.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5583,7 +5527,6 @@ const data = {
                     num: 4,
                     title: "Unit 4",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/04.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5598,7 +5541,6 @@ const data = {
                     num: 5,
                     title: "Unit 5",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/05.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5613,7 +5555,6 @@ const data = {
                     num: 6,
                     title: "Unit 6",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/06.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5628,7 +5569,6 @@ const data = {
                     num: 7,
                     title: "Unit 7",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/07.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5643,7 +5583,6 @@ const data = {
                     num: 8,
                     title: "Unit 8",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/08.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5658,7 +5597,6 @@ const data = {
                     num: 9,
                     title: "Unit 9",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/09.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5673,7 +5611,6 @@ const data = {
                     num: 10,
                     title: "Unit 10",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/10.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5688,7 +5625,6 @@ const data = {
                     num: 11,
                     title: "Unit 11",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/11.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5703,7 +5639,6 @@ const data = {
                     num: 12,
                     title: "Unit 12",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/12.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5718,7 +5653,6 @@ const data = {
                     num: 13,
                     title: "Unit 13",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/13.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5733,7 +5667,6 @@ const data = {
                     num: 14,
                     title: "Unit 14",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/14.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5748,7 +5681,6 @@ const data = {
                     num: 15,
                     title: "Unit 15",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/15.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5763,7 +5695,6 @@ const data = {
                     num: 16,
                     title: "Unit 16",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/16.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5778,7 +5709,6 @@ const data = {
                     num: 17,
                     title: "Unit 17",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/17.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5793,7 +5723,6 @@ const data = {
                     num: 18,
                     title: "Unit 18",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/18.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5808,7 +5737,6 @@ const data = {
                     num: 19,
                     title: "Unit 19",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/19.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5823,7 +5751,6 @@ const data = {
                     num: 20,
                     title: "Unit 20",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/20.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5838,7 +5765,6 @@ const data = {
                     num: 21,
                     title: "Unit 21",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/21.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5853,7 +5779,6 @@ const data = {
                     num: 22,
                     title: "Unit 22",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/22.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5868,7 +5793,6 @@ const data = {
                     num: 23,
                     title: "Unit 23",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/23.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5883,7 +5807,6 @@ const data = {
                     num: 24,
                     title: "Unit 24",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/24.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5898,7 +5821,6 @@ const data = {
                     num: 25,
                     title: "Unit 25",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/25.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5913,7 +5835,6 @@ const data = {
                     num: 26,
                     title: "Unit 26",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/26.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5928,7 +5849,6 @@ const data = {
                     num: 27,
                     title: "Unit 27",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/27.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5943,7 +5863,6 @@ const data = {
                     num: 28,
                     title: "Unit 28",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/28.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5958,7 +5877,6 @@ const data = {
                     num: 29,
                     title: "Unit 29",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/29.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5973,7 +5891,6 @@ const data = {
                     num: 30,
                     title: "Unit 30",
                     audioBook: { "Reader": "https://ia801403.us.archive.org/0/items/4000-essential-english-words-3/30.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5998,7 +5915,6 @@ const data = {
                     num: 1,
                     title: "Unit 1",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/01.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6013,7 +5929,6 @@ const data = {
                     num: 2,
                     title: "Unit 2",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/02.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6028,7 +5943,6 @@ const data = {
                     num: 3,
                     title: "Unit 3",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/03.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6043,7 +5957,6 @@ const data = {
                     num: 4,
                     title: "Unit 4",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/04.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6058,7 +5971,6 @@ const data = {
                     num: 5,
                     title: "Unit 5",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/05.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6073,7 +5985,6 @@ const data = {
                     num: 6,
                     title: "Unit 6",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/06.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6088,7 +5999,6 @@ const data = {
                     num: 7,
                     title: "Unit 7",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/07.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6103,7 +6013,6 @@ const data = {
                     num: 8,
                     title: "Unit 8",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/08.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6118,7 +6027,6 @@ const data = {
                     num: 9,
                     title: "Unit 9",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/09.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6133,7 +6041,6 @@ const data = {
                     num: 10,
                     title: "Unit 10",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/10.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6148,7 +6055,6 @@ const data = {
                     num: 11,
                     title: "Unit 11",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/11.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6163,7 +6069,6 @@ const data = {
                     num: 12,
                     title: "Unit 12",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/12.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6178,7 +6083,6 @@ const data = {
                     num: 13,
                     title: "Unit 13",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/13.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6193,7 +6097,6 @@ const data = {
                     num: 14,
                     title: "Unit 14",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/14.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6208,7 +6111,6 @@ const data = {
                     num: 15,
                     title: "Unit 15",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/15.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6223,7 +6125,6 @@ const data = {
                     num: 16,
                     title: "Unit 16",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/16.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6238,7 +6139,6 @@ const data = {
                     num: 17,
                     title: "Unit 17",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/17.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6253,7 +6153,6 @@ const data = {
                     num: 18,
                     title: "Unit 18",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/18.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6268,7 +6167,6 @@ const data = {
                     num: 19,
                     title: "Unit 19",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/19.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6283,7 +6181,6 @@ const data = {
                     num: 20,
                     title: "Unit 20",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/20.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6298,7 +6195,6 @@ const data = {
                     num: 21,
                     title: "Unit 21",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/21.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6313,7 +6209,6 @@ const data = {
                     num: 22,
                     title: "Unit 22",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/22.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6328,7 +6223,6 @@ const data = {
                     num: 23,
                     title: "Unit 23",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/23.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6343,7 +6237,6 @@ const data = {
                     num: 24,
                     title: "Unit 24",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/24.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6358,7 +6251,6 @@ const data = {
                     num: 25,
                     title: "Unit 25",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/25.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6373,7 +6265,6 @@ const data = {
                     num: 26,
                     title: "Unit 26",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/26.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6388,7 +6279,6 @@ const data = {
                     num: 27,
                     title: "Unit 27",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/27.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6403,7 +6293,6 @@ const data = {
                     num: 28,
                     title: "Unit 28",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/28.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6418,7 +6307,6 @@ const data = {
                     num: 29,
                     title: "Unit 29",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/29.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6433,7 +6321,6 @@ const data = {
                     num: 30,
                     title: "Unit 30",
                     audioBook: { "Reader": "https://dn721503.ca.archive.org/0/items/4000-essential-english-words-5_202609/30.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6459,7 +6346,6 @@ const data = {
                     num: 1,
                     title: "Unit 1",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/01.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6474,7 +6360,6 @@ const data = {
                     num: 2,
                     title: "Unit 2",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/02.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6489,7 +6374,6 @@ const data = {
                     num: 3,
                     title: "Unit 3",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/03.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6504,7 +6388,6 @@ const data = {
                     num: 4,
                     title: "Unit 4",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/04.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6519,7 +6402,6 @@ const data = {
                     num: 5,
                     title: "Unit 5",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/05.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6534,7 +6416,6 @@ const data = {
                     num: 6,
                     title: "Unit 6",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/06.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6549,7 +6430,6 @@ const data = {
                     num: 7,
                     title: "Unit 7",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/07.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6564,7 +6444,6 @@ const data = {
                     num: 8,
                     title: "Unit 8",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/08.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6579,7 +6458,6 @@ const data = {
                     num: 9,
                     title: "Unit 9",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/09.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6594,7 +6472,6 @@ const data = {
                     num: 10,
                     title: "Unit 10",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/10.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6609,7 +6486,6 @@ const data = {
                     num: 11,
                     title: "Unit 11",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/11.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6624,7 +6500,6 @@ const data = {
                     num: 12,
                     title: "Unit 12",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/12.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6639,7 +6514,6 @@ const data = {
                     num: 13,
                     title: "Unit 13",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/13.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6654,7 +6528,6 @@ const data = {
                     num: 14,
                     title: "Unit 14",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/14.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6669,7 +6542,6 @@ const data = {
                     num: 15,
                     title: "Unit 15",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/15.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6684,7 +6556,6 @@ const data = {
                     num: 16,
                     title: "Unit 16",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/16.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6699,7 +6570,6 @@ const data = {
                     num: 17,
                     title: "Unit 17",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/17.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6714,7 +6584,6 @@ const data = {
                     num: 18,
                     title: "Unit 18",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/18.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6729,7 +6598,6 @@ const data = {
                     num: 19,
                     title: "Unit 19",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/19.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6744,7 +6612,6 @@ const data = {
                     num: 20,
                     title: "Unit 20",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/20.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6759,7 +6626,6 @@ const data = {
                     num: 21,
                     title: "Unit 21",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/21.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6774,7 +6640,6 @@ const data = {
                     num: 22,
                     title: "Unit 22",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/22.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6789,7 +6654,6 @@ const data = {
                     num: 23,
                     title: "Unit 23",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/23.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6804,7 +6668,6 @@ const data = {
                     num: 24,
                     title: "Unit 24",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/24.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6819,7 +6682,6 @@ const data = {
                     num: 25,
                     title: "Unit 25",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/25.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6834,7 +6696,6 @@ const data = {
                     num: 26,
                     title: "Unit 26",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/26.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6849,7 +6710,6 @@ const data = {
                     num: 27,
                     title: "Unit 27",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/27.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6864,7 +6724,6 @@ const data = {
                     num: 28,
                     title: "Unit 28",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/28.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6879,7 +6738,6 @@ const data = {
                     num: 29,
                     title: "Unit 29",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/29.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -6894,7 +6752,6 @@ const data = {
                     num: 30,
                     title: "Unit 30",
                     audioBook: { "Reader": "https://ia600504.us.archive.org/26/items/4000-essential-english-words-6/30.mp3" },
-                    clipRange: { "Reader": "" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
