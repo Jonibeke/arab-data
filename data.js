@@ -6839,3 +6839,5 @@ const data = {
 
     ]
 };
+
+data.next = ["https://css-bde.pages.dev/data2.js"];
