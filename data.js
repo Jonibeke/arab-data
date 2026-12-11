@@ -3037,7 +3037,7 @@ const data = {
                     title: "التعليم الجامعي الحضوري والتعليم الإلكتروني",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/01.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/01.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/01.js",
                     audioBookTimes: { "reader-1": "" },
                     mashq: "https://css-bde.pages.dev/arab/insho/mas/01.js",
@@ -3045,7 +3045,7 @@ const data = {
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/01.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/01.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/01.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/01.mp3"
                         }
                     ]
@@ -3055,7 +3055,7 @@ const data = {
                     title: "الذكاء الاصطناعي ومستقبل الوظائف",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/02.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/02.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/02.js",
                     audioBookTimes: { "reader-1": "" },
                     mashq: "https://css-bde.pages.dev/arab/insho/mas/02.js",
@@ -3063,7 +3063,7 @@ const data = {
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/02.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/02.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/02.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/02.mp3"
                         }
                     ]
@@ -3073,7 +3073,7 @@ const data = {
                     title: "العمل داخل الوطن أم الهجرة إلى الخارج؟",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/03.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/03.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/03.js",
                     audioBookTimes: { "reader-1": "" },
                     mashq: "https://css-bde.pages.dev/arab/insho/mas/03.js",
@@ -3081,7 +3081,7 @@ const data = {
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/03.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/03.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/03.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/03.mp3"
                         }
                     ]
@@ -3091,14 +3091,14 @@ const data = {
                     title: "التعليم التقليدي أم التعليم عبر الإنترنت؟",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/04.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/04.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/04.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/04.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/04.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/04.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/04.mp3"
                         }
                     ]
@@ -3108,14 +3108,14 @@ const data = {
                     title: "عمل المرأة والتوازن بين الحياة المهنية والأسرية",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/05.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/05.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/05.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/05.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/05.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/05.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/05.mp3"
                         }
                     ]
@@ -3125,14 +3125,14 @@ const data = {
                     title: "التلوث البيئي: مسؤولية الدولة أم الفرد؟",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/06.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/06.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/06.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/06.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/06.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/06.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/06.mp3"
                         }
                     ]
@@ -3142,14 +3142,14 @@ const data = {
                     title: "الإعلانات بين دعم الاقتصاد وتشجيع الاستهلاك المفرط",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/07.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/07.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/07.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/07.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/07.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/07.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/07.mp3"
                         }
                     ]
@@ -3159,14 +3159,14 @@ const data = {
                     title: "هجرة العقول بين الخسارة الوطنية وفرص التطور",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/08.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/08.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/08.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/08.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/08.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/08.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/08.mp3"
                         }
                     ]
@@ -3176,14 +3176,14 @@ const data = {
                     title: "وسائل التواصل الاجتماعي ووسائل الإعلام التقليدية",
                     about: "",
                     img: "",
-                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/09.wav" },
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/09.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/09.js",
                     audioBookTimes: { "reader-1": "" },
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/insho/les/09.js",
-                            audioTimes: "https://css-bde.pages.dev/arab/insho/les-time/09.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/insho/les_tim/09.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/les-aud/09.mp3"
                         }
                     ]
