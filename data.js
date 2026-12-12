@@ -2369,8 +2369,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/01A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/01A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/01A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2391,8 +2391,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/02A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/02A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/02A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2413,8 +2413,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/03A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/03A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/03A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2435,8 +2435,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/04A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/04A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/04A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2457,8 +2457,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/05A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/05A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/05A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2479,8 +2479,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/06A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/06A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/06A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2501,8 +2501,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/07A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/07A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/07A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2523,8 +2523,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/08A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/08A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/08A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2545,8 +2545,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/09A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/09A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/09A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2567,8 +2567,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/10A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/10A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/10A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2589,8 +2589,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/11A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/11A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/11A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2611,8 +2611,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/12A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/12A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/12A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2633,8 +2633,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/13A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/13A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/13A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2655,8 +2655,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/14A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/14A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/14A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2677,8 +2677,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/15A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/15A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/15A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2699,8 +2699,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/16A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/16A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/16A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2721,8 +2721,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/17A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/17A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/17A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2743,8 +2743,8 @@ const data = {
                         {
                             label:      "Tahlil A",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/18A.js",
-                            audioTimes: "",
-                            audio:      ""
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/18A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/18A.mp3"
                         },
                         {
                             label:      "Tahlil B",
@@ -2763,6 +2763,12 @@ const data = {
                     subtitle: "https://arab-data.pages.dev/arab%20tili/hanbal/sub/19.srt",
                     analyses: [
                         {
+                            label:      "Tahlil A",
+                            lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/19A.js",
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/19A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/19A.mp3"
+                        },
+                        {
                             label:      "Tahlil B",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/19B.js",
                             audioTimes: "",
@@ -2778,6 +2784,12 @@ const data = {
                     video:    "https://pub-faafccdb77b742b298c107f7c8436b69.r2.dev/videos/hanbal/20.mp4",
                     subtitle: "https://arab-data.pages.dev/arab%20tili/hanbal/sub/20.srt",
                     analyses: [
+                        {
+                            label:      "Tahlil A",
+                            lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/20A.js",
+                            audioTimes: "https://arab-data.pages.dev/arab%20tili/hanbal/les-tim/20A.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/hanbal/les_aud/20A.mp3"
+                        },
                         {
                             label:      "Tahlil B",
                             lessons:    "https://arab-data.pages.dev/arab%20tili/hanbal/les/20B.js",
@@ -6659,7 +6671,7 @@ const data = {
             language: "ingliz-tili",
             title: "4000 Words 6",
             type: "book",
-            tur: "yopiq",
+            // tur: "yopiq",
             img: "https://arab-data.pages.dev/inglis%20tili/img/4000_6.jpg",
             meta: "daraja: B2-C1",
             episodes: [
