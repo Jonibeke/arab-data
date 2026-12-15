@@ -3220,6 +3220,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/1_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/1_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/1_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3237,6 +3238,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/1_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/1_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/1_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3317,6 +3319,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/1_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/1_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/1_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3334,6 +3337,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/1_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/1_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/1_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3351,6 +3355,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/1_3.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/1_3.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/1_3.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3368,6 +3373,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/2_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/2_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/2_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3385,6 +3391,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/2_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/2_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/2_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3544,6 +3551,142 @@ const data = {
                             lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/5_2.js",
                             audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/5_2.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/5_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 15,
+                    title: "الوحدة 5 - النص 3",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/5_3.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/5_3.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/5_3.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/5_3.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/5_3.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 16,
+                    title: "الوحدة 6 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/6_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/6_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/6_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/6_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/6_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 17,
+                    title: "الوحدة 6 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/6_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/6_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/6_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/6_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/6_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 18,
+                    title: "الوحدة 7 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/7_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/7_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/7_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/7_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/7_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 19,
+                    title: "الوحدة 7 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/7_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/7_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/7_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/7_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/7_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 20,
+                    title: "الوحدة 8 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/8_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/8_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/8_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/8_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/8_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 21,
+                    title: "الوحدة 8 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/8_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/8_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/8_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/8_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/8_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 22,
+                    title: "الوحدة 8 - النص 3",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/8_3.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/8_3.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_i_b2/les/8_3.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_i_b2/les_tim/8_3.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/les-aud/8_3.mp3"
                         }
                     ]
                 }
