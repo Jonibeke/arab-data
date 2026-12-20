@@ -3256,6 +3256,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/2_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/2_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/2_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3273,6 +3274,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/2_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/2_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/2_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3290,12 +3292,203 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/3_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/3_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/3_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/3_1.js",
                             audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/3_1.js",
                             audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/3_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 6,
+                    title: "الوحدة 3 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/3_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/3_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/3_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/3_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/3_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/3_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 7,
+                    title: "الوحدة 4 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/4_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/4_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/4_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/4_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/4_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/4_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 8,
+                    title: "الوحدة 4 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/4_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/4_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/4_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/4_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/4_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/4_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 9,
+                    title: "الوحدة 5 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/5_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/5_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/5_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/5_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/5_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 10,
+                    title: "الوحدة 5 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/5_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/5_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/5_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/5_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/5_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 11,
+                    title: "الوحدة 6 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/6_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/6_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/6_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/6_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/6_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 12,
+                    title: "الوحدة 6 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/6_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/6_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/6_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/6_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/6_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 13,
+                    title: "الوحدة 7 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/7_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/7_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/7_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/7_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/7_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 14,
+                    title: "الوحدة 7 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/7_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/7_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/7_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/7_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/7_2.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 15,
+                    title: "الوحدة 8 - النص 1",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/8_1.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/8_1.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/8_1.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/8_1.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/8_1.mp3"
+                        }
+                    ]
+                },
+                {
+                    num: 16,
+                    title: "الوحدة 8 - النص 2",
+                    about: "",
+                    img: "",
+                    audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/8_2.mp3" },
+                    audioBookTimes: { "reader-1": "" },
+                    layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/8_2.js",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/8_2.js",
+                            audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/8_2.js",
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/8_2.mp3"
                         }
                     ]
                 }
@@ -3409,6 +3602,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/3_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/3_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/3_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3426,6 +3620,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/3_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/3_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/3_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3443,6 +3638,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/3_3.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/3_3.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/3_3.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3460,6 +3656,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/3_4.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/3_4.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/3_4.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3477,6 +3674,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/4_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/4_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/4_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3494,6 +3692,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/4_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/4_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/4_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3511,6 +3710,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/4_3.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/4_3.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/4_3.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3528,6 +3728,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/5_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/5_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/5_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3545,6 +3746,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/5_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/5_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/5_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3562,6 +3764,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/5_3.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/5_3.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/5_3.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3579,6 +3782,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-i/aud/6_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_i_b2/lay/6_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_i_b2/mas/6_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -4661,7 +4865,7 @@ const data = {
                 {
                     num: 1,
                     title: "Unit 1",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2001.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2001.mp3" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/01A.js",
                     analyses: [
@@ -4676,7 +4880,7 @@ const data = {
                 {
                     num: 2,
                     title: "Unit 2",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2002.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2002.mp3" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/02A.js",
                     analyses: [
@@ -4691,7 +4895,7 @@ const data = {
                 {
                     num: 3,
                     title: "Unit 3",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2003.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2003.mp3" },
                     audioBookTimes: { "Reader": "" },
                     reviewAudio: "learn_la/7",
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/03A.js",
@@ -4707,7 +4911,7 @@ const data = {
                 {
                     num: 4,
                     title: "Unit 4",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2004.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2004.mp3" },
                     audioBookTimes: { "Reader": "" },
                     reviewAudio: "learn_la/8",
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/04A.js",
@@ -4723,7 +4927,7 @@ const data = {
                 {
                     num: 5,
                     title: "Unit 5",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2005.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2005.mp3" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/05A.js",
                     analyses: [
@@ -4738,7 +4942,7 @@ const data = {
                 {
                     num: 6,
                     title: "Unit 6",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2006.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2006.mp3" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/06A.js",
                     analyses: [
@@ -4753,7 +4957,7 @@ const data = {
                 {
                     num: 7,
                     title: "Unit 7",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2007.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2007.mp3" },
                     audioBookTimes: { "Reader": "" },
                     mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/07A.js",
                     analyses: [
@@ -4768,7 +4972,7 @@ const data = {
                 {
                     num: 8,
                     title: "Unit 8",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2008.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2008.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4782,7 +4986,7 @@ const data = {
                 {
                     num: 9,
                     title: "Unit 9",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2009.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2009.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4796,7 +5000,7 @@ const data = {
                 {
                     num: 10,
                     title: "Unit 10",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2010.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2010.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4810,7 +5014,7 @@ const data = {
                 {
                     num: 11,
                     title: "Unit 11",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2011.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2011.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4824,7 +5028,7 @@ const data = {
                 {
                     num: 12,
                     title: "Unit 12",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2012.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2012.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4838,7 +5042,7 @@ const data = {
                 {
                     num: 13,
                     title: "Unit 13",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2013.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2013.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4852,7 +5056,7 @@ const data = {
                 {
                     num: 14,
                     title: "Unit 14",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2014.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2014.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4866,7 +5070,7 @@ const data = {
                 {
                     num: 15,
                     title: "Unit 15",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2015.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2015.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4880,7 +5084,7 @@ const data = {
                 {
                     num: 16,
                     title: "Unit 16",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2016.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2016.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4894,7 +5098,7 @@ const data = {
                 {
                     num: 17,
                     title: "Unit 17",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2017.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2017.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4908,7 +5112,7 @@ const data = {
                 {
                     num: 18,
                     title: "Unit 18",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2018.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2018.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4922,7 +5126,7 @@ const data = {
                 {
                     num: 19,
                     title: "Unit 19",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2019.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2019.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4936,7 +5140,7 @@ const data = {
                 {
                     num: 20,
                     title: "Unit 20",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2020.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2020.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4950,7 +5154,7 @@ const data = {
                 {
                     num: 21,
                     title: "Unit 21",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2021.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2021.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4964,7 +5168,7 @@ const data = {
                 {
                     num: 22,
                     title: "Unit 22",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2022.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2022.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4978,7 +5182,7 @@ const data = {
                 {
                     num: 23,
                     title: "Unit 23",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2023.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2023.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -4992,7 +5196,7 @@ const data = {
                 {
                     num: 24,
                     title: "Unit 24",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2024.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2024.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5006,7 +5210,7 @@ const data = {
                 {
                     num: 25,
                     title: "Unit 25",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2025.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2025.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5020,7 +5224,7 @@ const data = {
                 {
                     num: 26,
                     title: "Unit 26",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2026.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2026.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5034,7 +5238,7 @@ const data = {
                 {
                     num: 27,
                     title: "Unit 27",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2027.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2027.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5048,7 +5252,7 @@ const data = {
                 {
                     num: 28,
                     title: "Unit 28",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2028.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2028.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5062,7 +5266,7 @@ const data = {
                 {
                     num: 29,
                     title: "Unit 29",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2029.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2029.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
@@ -5076,7 +5280,7 @@ const data = {
                 {
                     num: 30,
                     title: "Unit 30",
-                    audioBook: { "Reader": "https://made-video.sgjibebk573x.workers.dev/4000-word/book-aud/Unit%2030.mp3" },
+                    audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2030.mp3" },
                     audioBookTimes: { "Reader": "" },
                     analyses: [
                         {
