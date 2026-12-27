@@ -3172,6 +3172,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/04.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/04.js",
                     audioBookTimes: { "reader-1": "" },
+                    mashq: "https://css-bde.pages.dev/arab/insho/mas/04.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3189,6 +3190,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/05.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/05.js",
                     audioBookTimes: { "reader-1": "" },
+                    mashq: "https://css-bde.pages.dev/arab/insho/mas/05.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3206,6 +3208,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/06.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/06.js",
                     audioBookTimes: { "reader-1": "" },
+                    mashq: "https://css-bde.pages.dev/arab/insho/mas/06.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3223,6 +3226,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/07.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/07.js",
                     audioBookTimes: { "reader-1": "" },
+                    mashq: "https://css-bde.pages.dev/arab/insho/mas/07.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3240,6 +3244,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/08.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/08.js",
                     audioBookTimes: { "reader-1": "" },
+                    mashq: "https://css-bde.pages.dev/arab/insho/mas/08.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3257,6 +3262,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/insha/aud/09.mp3" },
                     layout: "https://css-bde.pages.dev/arab/insho/lay/09.js",
                     audioBookTimes: { "reader-1": "" },
+                    mashq: "https://css-bde.pages.dev/arab/insho/mas/09.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3430,6 +3436,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/5_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/5_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/5_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3447,6 +3454,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/5_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/5_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/5_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3464,6 +3472,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/6_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/6_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/6_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3481,6 +3490,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/6_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/6_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/6_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3498,6 +3508,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/7_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/7_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/7_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3515,6 +3526,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/7_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/7_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/7_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3532,6 +3544,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/8_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/8_1.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/8_1.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
@@ -3549,6 +3562,7 @@ const data = {
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/8_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/8_2.js",
+                    mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/8_2.js",
                     analyses: [
                         {
                             label:      "Tahlil 1",
