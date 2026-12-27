@@ -3291,6 +3291,8 @@ const data = {
                     img: "",
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/1_1.mp3" },
                     audioBookTimes: { "reader-1": "" },
+                    audioBookRev:      { "uz-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/t-aud/1_1.wav" },
+                    audioBookTimesRev: { "uz-1": "https://css-bde.pages.dev/arab/miftah_q_b2/t_aud_tim/1_1.js" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/1_1.js",
                     mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/1_1.js",
                     analyses: [
@@ -3298,7 +3300,9 @@ const data = {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/1_1.js",
                             audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/1_1.js",
-                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/1_1.mp3"
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/1_1.mp3",
+                            audioRev:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/t-les-aud/1_1.mp3",
+                            audioTimesRev: "https://css-bde.pages.dev/arab/miftah_q_b2/t_les_tim/1_1.js"
                         }
                     ]
                 },
@@ -3309,6 +3313,8 @@ const data = {
                     img: "",
                     audioBook: { "reader-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/aud/1_2.mp3" },
                     audioBookTimes: { "reader-1": "" },
+                    audioBookRev:      { "uz-1": "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/t-aud/1_2.wav" },
+                    audioBookTimesRev: { "uz-1": "https://css-bde.pages.dev/arab/miftah_q_b2/t_aud_tim/1_2.js" },
                     layout: "https://css-bde.pages.dev/arab/miftah_q_b2/lay/1_2.js",
                     mashq: "https://css-bde.pages.dev/arab/miftah_q_b2/mas/1_2.js",
                     analyses: [
@@ -3316,7 +3322,9 @@ const data = {
                             label:      "Tahlil 1",
                             lessons:    "https://css-bde.pages.dev/arab/miftah_q_b2/les/1_2.js",
                             audioTimes: "https://css-bde.pages.dev/arab/miftah_q_b2/les_tim/1_2.js",
-                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/1_2.mp3"
+                            audio:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/les-aud/1_2.mp3",
+                            audioRev:      "https://pub-22223c50eaaf4b81a0376d7332e20969.r2.dev/miftah-q/t-les-aud/1_2.mp3",
+                            audioTimesRev: "https://css-bde.pages.dev/arab/miftah_q_b2/t_les_tim/1_2.js"
                         }
                     ]
                 },
@@ -5662,6 +5670,49 @@ const data = {
         },
 
         {
+            id: "maryam",
+            language: "ingliz-tili",
+            title: "Saint Mary",
+            type: "kino",
+            img: "",
+            meta: "",
+            episodes: [
+                {
+                    num: 1,
+                    title: "Saint Mary 1",
+                    about: "",
+                    img:      "",
+                    video:    "https://www.youtube.com/watch?v=OMpDif7E_Ac",
+                    subtitle: "https://css-bde.pages.dev/eng/maryam/sub/01.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/eng/maryam/les/01.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                },
+                {
+                    num: 2,
+                    title: "Saint Mary 2",
+                    about: "",
+                    img:      "",
+                    video:    "https://www.youtube.com/watch?v=PPa0oJ-gX1o",
+                    subtitle: "https://css-bde.pages.dev/eng/maryam/sub/02.srt",
+                    analyses: [
+                        {
+                            label:      "Tahlil 1",
+                            lessons:    "https://css-bde.pages.dev/eng/maryam/les/02.js",
+                            audioTimes: "",
+                            audio:      ""
+                        }
+                    ]
+                }
+            ]
+        },
+
+        {
             id: "fixies-english-book",
             type: "book",              // "quran" EMAS — shunda isQuranBook false bo'ladi
             title: "4000 Words 1",
@@ -5781,6 +5832,7 @@ const data = {
                     title: "Unit 8",
                     audioBook: { "Reader": "https://dn710307.ca.archive.org/0/items/audio-4000-essential-english-words/Unit%2008.mp3" },
                     audioBookTimes: { "Reader": "" },
+                    mashq: "https://arab-data.pages.dev/inglis%20tili/4000_w_1/mashq/08A.js",
                     analyses: [
                         {
                             label: "Tahlil",
